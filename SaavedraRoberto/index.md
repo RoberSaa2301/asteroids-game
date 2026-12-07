@@ -19,3 +19,6 @@
 - Fácil
 - Intermedio
 - Avanzado
+
+## Sistema de Puntuación
+Puntos por asteroide pequeño, mediano y grande
