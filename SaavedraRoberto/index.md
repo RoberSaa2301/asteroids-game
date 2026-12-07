@@ -11,3 +11,6 @@
 ## Créditos y Autoría
 - Instituto Tecnológico Superior San Antonio (TESA)
 - NRC 4144 Fundamentos De Control De Versiones Y Devops.
+
+## Historial de Versiones
+- v1.0 - Configuración inicial, v1.1 - Documentación
