@@ -26,3 +26,5 @@ Puntos por asteroide pequeño, mediano y grande
 ## Mejoras Pendientes (Roadmap)
 - Efectos de sonido
 - Tabla de récords
+- Soporte táctil
+- Modos extra
