@@ -6,3 +6,4 @@
 - **Correo electrónico:** rsaavedra@estud.tesa.edu.ec
 
 ## Reglas y Controles del Juego
+- Descripción de puntuación y vidas del juego Asteroids.
