@@ -1,0 +1,6 @@
+# Perfil del Estudiante
+
+- **Nombre:** Roberto Saavedra
+- **Edad:** 51
+- **Profesión:** Estudiante de Desarrollo de Software
+- **Correo electrónico:** rsaavedra@estud.tesa.edu.ec
