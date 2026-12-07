@@ -14,3 +14,8 @@
 
 ## Historial de Versiones
 - v1.0 - Configuración inicial, v1.1 - Documentación
+
+## Niveles de Dificultad
+- Fácil
+- Intermedio
+- Avanzado
