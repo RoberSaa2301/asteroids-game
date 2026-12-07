@@ -7,3 +7,7 @@
 
 ## Reglas y Controles del Juego
 - Descripción de puntuación y vidas del juego Asteroids.
+
+## Créditos y Autoría
+- Instituto Tecnológico Superior San Antonio (TESA)
+- NRC 4144 Fundamentos De Control De Versiones Y Devops.
